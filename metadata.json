@@ -1,0 +1,6 @@
+{
+  "name": "Pair Trading Analyzer",
+  "description": "Compare two equities and Binance cryptocurrencies with normalized ratio charts, real-time Z-score, Engle-Granger cointegration P-score, and simulated execution.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
